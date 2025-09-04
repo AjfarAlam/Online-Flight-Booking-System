@@ -6,10 +6,10 @@ The system includes **user authentication, booking logic, and an interactive int
 ---
 
 ## 🚀 Features
-- 🔐 User authentication & secure login system  
-- 📑 Flight search and booking functionality  
-- ✏️ Manage & update bookings   
-- 🗄️ MySQL database integration for persistent storage  
+- User authentication & secure login system  
+- Flight search and booking functionality  
+- Manage & update bookings   
+- MySQL database integration for persistent storage  
 
 ---
 
